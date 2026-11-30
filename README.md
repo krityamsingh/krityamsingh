@@ -1,100 +1,159 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=225&color=0:050816,50:0a1628,100:1e6fff&text=KRITYAM%20SINGH&fontSize=52&fontColor=ffffff&fontAlignY=37&desc=AI%20%26%20ML%20Student%20%7C%20Software%20Developer&descAlignY=58&descSize=19&animation=fadeIn" alt="Krityam Singh — AI and ML student, software developer" />
+<img src="./assets/studio-hero.svg" width="100%" alt="Krityam Singh — AI and ML developer, illustrated laptop studio and developer ID card" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1200&color=58A6FF&center=true&vCenter=true&width=800&lines=Building+AI-powered+applications;Exploring+AI+agents+and+machine+learning;Engineering+ideas+into+working+software" alt="Building AI-powered applications, exploring AI agents and machine learning" />
+<h3>AI / ML Student · AI Agent Developer · Software Developer</h3>
 
-[![Repositories](https://img.shields.io/badge/Repositories-0a1628?style=for-the-badge&logo=github&logoColor=58a6ff)](https://github.com/krityamsingh?tab=repositories)
-[![Portfolio](https://img.shields.io/badge/PROJECT%20STARK-1e6fff?style=for-the-badge&logo=react&logoColor=white)](https://github.com/krityamsingh/krityam-project-stark-portfolio)
-[![Email](https://img.shields.io/badge/Email-0a1628?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krityamsingh100@gmail.com)
-[![Telegram](https://img.shields.io/badge/Telegram-0a1628?style=for-the-badge&logo=telegram&logoColor=58a6ff)](https://t.me/Unrealrajput)
+B.Tech CSE (Artificial Intelligence & Machine Learning) · OIST, India
 
-**Open to remote internships, open-source collaboration and AI engineering opportunities.**
+[![Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-11402C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krityamsingh?tab=repositories)
+[![Portfolio](https://img.shields.io/badge/PROJECT_STARK-11402C?style=for-the-badge&logo=react&logoColor=CFEFE0)](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+[![Email](https://img.shields.io/badge/CONTACT-11402C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krityamsingh100@gmail.com)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-11402C?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Unrealrajput)
+
+**Open to internships, open-source collaboration and AI engineering opportunities.**
 
 </div>
 
 ---
 
-## 01 / About me
+## 01 / My studio
 
-I'm an Artificial Intelligence and Machine Learning student in India, building software at the intersection of AI, automation and web development. I enjoy turning ideas into prototypes, working through technical problems and iterating on real applications.
+I am a computer science student specializing in AI and machine learning. I build software that connects intelligent agents, practical automation and responsive user interfaces.
 
-- **Building:** AI applications, agent-based workflows and video automation tools.
-- **Learning:** Machine learning, deep learning, computer vision, NLP and AI system design.
-- **Developing:** Python backends, APIs, responsive web interfaces and deployment workflows.
-- **Environment:** Linux, Git, Docker and AI-assisted development tools.
+```python
+developer = {
+    "name": "Krityam Singh",
+    "education": "B.Tech CSE (AI/ML)",
+    "languages": ["Python", "Go"],
+    "focus": ["AI agents", "Machine learning", "Automation"],
+    "environment": ["Linux", "Git", "Docker"],
+    "mission": "Turn ambitious ideas into useful software."
+}
+```
 
-## 02 / Selected projects
+## 02 / Selected work
 
-| Project | Engineering focus | Status |
-| :--- | :--- | :--- |
-| [**Genesis**](https://github.com/krityamsingh/Genesis) | AI platform prototype with model routing, agent workflows, connected memory and a FastAPI / React architecture. | In development |
-| [**AI-Clipping**](https://github.com/krityamsingh/AI-Clipping) | Local, agent-assisted video editing workflows using transcription, highlight analysis, edit plans, captions and rendering. | In development |
-| [**PROJECT STARK**](https://github.com/krityamsingh/krityam-project-stark-portfolio) | Cinematic personal portfolio using React, TypeScript, Vite and Three.js. | In development |
-| [**Genesis AI**](https://github.com/krityamsingh/genesis-ai) | AI application experiments with a Python backend, React frontend and Jupyter notebooks. | Experimental |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-> These are evolving projects and prototypes, not claims of production readiness.
+<sub>CASE 01 / ARTIFICIAL INTELLIGENCE</sub>
 
-## 03 / Technology stack
+### [GENESISX](https://github.com/krityamsingh/Genesis)
+
+AI platform prototype exploring model routing, agent orchestration, connected memory and workflow execution.
+
+`Python` `FastAPI` `React`
+
+[Explore repository →](https://github.com/krityamsingh/Genesis)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>CASE 02 / INTELLIGENT MEDIA</sub>
+
+### [AI CLIPPING](https://github.com/krityamsingh/AI-Clipping)
+
+Local agent-assisted video editing workflows, including transcription, highlight analysis, edit plans and rendering.
+
+`Python` `FFmpeg` `AI Agents`
+
+[Explore repository →](https://github.com/krityamsingh/AI-Clipping)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<sub>CASE 03 / MULTI-AGENT AUTOMATION</sub>
+
+### [SEO AUTOMATION](https://github.com/krityamsingh/SEO-automation-tool)
+
+Multi-agent SEO research, task orchestration, shared retrieval memory and verification workflows.
+
+`Go` `Gin` `RAG`
+
+[Explore repository →](https://github.com/krityamsingh/SEO-automation-tool)
+
+</td>
+<td width="50%" valign="top">
+
+<sub>CASE 04 / CREATIVE ENGINEERING</sub>
+
+### [PROJECT STARK](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+
+Cinematic personal portfolio exploring scroll-driven storytelling, interactive WebGL and responsive design.
+
+`React` `TypeScript` `Three.js`
+
+[Explore repository →](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+
+</td>
+</tr>
+</table>
+
+*Selected repositories are evolving projects and prototypes; production readiness is not implied.*
+
+## 03 / Engineering toolkit
 
 <div align="center">
 
-**AI, machine learning & data**
+**Languages & AI**
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow&theme=dark" alt="Python and TensorFlow" />
+<img src="https://skillicons.dev/icons?i=python,go,tensorflow&theme=dark" alt="Python, Go and TensorFlow" />
 
-![Keras](https://img.shields.io/badge/Keras-0a1628?style=flat-square&logo=keras&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-0a1628?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-0a1628?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0a1628?style=flat-square&logo=scikitlearn&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-0a1628?style=flat-square&logo=jupyter&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-11402C?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-11402C?style=flat-square&logo=pandas&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-11402C?style=flat-square&logo=scikitlearn&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-11402C?style=flat-square&logo=keras&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-11402C?style=flat-square&logo=jupyter&logoColor=white)
 
-**Web & application development**
+**Web & backend**
 
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,threejs,fastapi&theme=dark&perline=8" alt="HTML, CSS, JavaScript, TypeScript, React, Vite, Three.js and FastAPI" />
 
-**Developer tools & deployment**
+**Development & deployment**
 
-<img src="https://skillicons.dev/icons?i=git,github,linux,docker,vscode,vercel&theme=dark" alt="Git, GitHub, Linux, Docker, VS Code and Vercel" />
-
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-0a1628?style=flat-square&logo=kalilinux&logoColor=58a6ff)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-0a1628?style=flat-square&logo=ffmpeg&logoColor=white)
+<img src="https://skillicons.dev/icons?i=linux,git,github,docker,vscode,vercel&theme=dark" alt="Linux, Git, GitHub, Docker, VS Code and Vercel" />
 
 </div>
 
-Technologies above reflect project experience and ongoing learning, rather than proficiency certifications.
+*Toolkit reflects project experience and ongoing learning, not proficiency certifications.*
 
-## 04 / Current focus
+## 04 / Research & development
 
-| Area | Direction |
+| Area | Current direction |
 | :--- | :--- |
+| Personal AI assistants | DONNA — exploring desktop AI assistance, voice interaction and permission-aware automation |
 | AI engineering | Agent orchestration, model integration, retrieval and evaluation |
-| Machine learning | Data preprocessing, supervised learning, model training and evaluation |
-| Full-stack development | API integration, application architecture and responsive interfaces |
-| Video automation | Transcription, highlight selection, editing plans and media processing |
-| Software engineering | Testing, debugging, documentation, version control and deployment |
+| Machine learning | Data preprocessing, training and model evaluation |
+| Software development | Backend APIs, user interfaces, debugging and deployment |
+| Intelligent media | Transcription, highlight selection and automated editing |
 
 ## 05 / GitHub activity
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=krityamsingh&show_icons=true&hide_border=true&theme=transparent&title_color=58a6ff&text_color=8b949e&icon_color=58a6ff" alt="GitHub statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=krityamsingh&theme=transparent&hide_border=true&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=8b949e&dates=8b949e" alt="GitHub contribution streak" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=krityamsingh&show_icons=true&hide_border=true&bg_color=0b2f20&title_color=cfeee0&text_color=e5f5ec&icon_color=82c8a1" alt="GitHub statistics" />
+<img width="49%" src="https://streak-stats.demolab.com?user=krityamsingh&hide_border=true&background=0b2f20&ring=82c8a1&fire=82c8a1&currStreakLabel=cfeee0&sideLabels=e5f5ec&dates=cfeee0&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub contribution streak" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=krityamsingh&bg_color=0a1628&color=58a6ff&line=1e6fff&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=krityamsingh&bg_color=0b2f20&color=cfeee0&line=82c8a1&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
 
-[![Followers](https://img.shields.io/github/followers/krityamsingh?style=flat-square&logo=github&label=Followers&color=1e6fff)](https://github.com/krityamsingh?tab=followers)
+[![Followers](https://img.shields.io/github/followers/krityamsingh?style=flat-square&logo=github&label=Followers&color=1a5a40)](https://github.com/krityamsingh?tab=followers)
 
 </div>
 
-## 06 / Let's connect
-
-I'm interested in opportunities involving AI/ML, Python development, AI agents, software engineering and full-stack applications. Explore my repositories, open an issue on a project or reach out through my existing contact links.
+---
 
 <div align="center">
 
-**Research. Build. Test. Improve. Repeat.**
+### 06 / Discuss a project
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:050816,50:0a1628,100:1e6fff&section=footer" alt="" />
+Interested in AI, automation or building something together?
+
+[Email](mailto:krityamsingh100@gmail.com) · [Telegram](https://t.me/Unrealrajput) · [GitHub](https://github.com/krityamsingh)
+
+**Research. Build. Test. Improve. Repeat.**
 
 </div>
