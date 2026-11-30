@@ -27,7 +27,7 @@ I am a computer science student specializing in AI and machine learning. I build
 
 <div align="center">
 
-<img src="./assets/project-bookshelf.svg" width="100%" alt="Animated bookshelf featuring GenesisX, AI Clipping, SEO Automation and DONNA AI" />
+<img src="./assets/project-bookshelf.svg" width="100%" alt="Animated bookshelf featuring GenesisXWeb, AI Clipping, SEO Automation and DONNA AI" />
 
 </div>
 
@@ -39,17 +39,17 @@ I am a computer science student specializing in AI and machine learning. I build
 <tr>
 <td width="50%" valign="top">
 
-<sub>CASE 01 / ARTIFICIAL INTELLIGENCE</sub>
+<sub>CASE 01 / FLAGSHIP SOCIAL MESSAGING PROJECT</sub>
 
-<a href="https://github.com/krityamsingh/Genesis"><img src="./assets/case-genesisx.svg" width="100%" alt="GenesisX animated concept illustration" /></a>
+### [GENESISXWEB](https://genesisxweb.in)
 
-### [GENESISX](https://github.com/krityamsingh/Genesis)
+Privacy-focused social messaging and communication project. The walkthrough demonstrates identity onboarding, username setup, contact discovery, chat and media sharing.
 
-AI platform prototype exploring model routing, agent orchestration, connected memory and workflow execution.
+`Messaging` `Identity` `Social communication`
 
-`Python` `FastAPI` `React`
+[Visit GenesisXWeb →](https://genesisxweb.in)
 
-[Explore repository →](https://github.com/krityamsingh/Genesis)
+<!-- Once the reviewed demo GIF is uploaded to assets/genesisxweb-demo.gif, add its linked image here. -->
 
 </td>
 <td width="50%" valign="top">
@@ -106,6 +106,8 @@ Personal desktop AI assistant project exploring natural voice interaction, intel
 
 ## 03 / Engineering toolkit
 
+<img src="./assets/toolkit.svg" width="100%" alt="Animated engineering toolkit" />
+
 <div align="center">
 
 **Languages & AI**
@@ -132,6 +134,8 @@ Personal desktop AI assistant project exploring natural voice interaction, intel
 
 ## 04 / Research & development
 
+<img src="./assets/research.svg" width="100%" alt="Animated research and development roadmap" />
+
 | Area | Current direction |
 | :--- | :--- |
 | Personal AI assistants | Natural language interaction, local AI and desktop automation |
@@ -141,6 +145,8 @@ Personal desktop AI assistant project exploring natural voice interaction, intel
 | Intelligent media | Transcription, highlight selection and automated editing |
 
 ## 05 / GitHub activity
+
+<img src="./assets/activity.svg" width="100%" alt="Animated software development workflow, with live GitHub metrics below" />
 
 <div align="center">
 
@@ -158,6 +164,8 @@ Personal desktop AI assistant project exploring natural voice interaction, intel
 <div align="center">
 
 ### 06 / Discuss a project
+
+<img src="./assets/contact.svg" width="100%" alt="Animated collaboration invitation" />
 
 Interested in AI, automation or building something together?
 
