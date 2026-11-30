@@ -40,6 +40,8 @@ developer = {
 
 </div>
 
+[Interactive Three.js library — source code](https://github.com/krityamsingh/krityamsingh/blob/main/index.html)
+
 ### Selected work
 
 <table>
