@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title id="title">Krityam Singh — AI and ML developer</title><desc id="desc">Dark green developer studio with a giant wordmark, illustrated laptop and developer identity card.</desc>
+<defs>
+<linearGradient id="bg" x2="0" y2="1"><stop stop-color="#092d20"/><stop offset=".64" stop-color="#14513a"/><stop offset="1" stop-color="#82bda1"/></linearGradient>
+<linearGradient id="word" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#a0c8b2" stop-opacity=".55"/></linearGradient>
+<linearGradient id="metal" x2="0" y2="1"><stop stop-color="#e6eae5"/><stop offset="1" stop-color="#789087"/></linearGradient>
+<linearGradient id="display" x2="1" y2="1"><stop stop-color="#071710"/><stop offset="1" stop-color="#102d23"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#e0ffed" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="960" height="420" rx="18" fill="url(#bg)"/><rect width="960" height="420" rx="18" fill="url(#grid)"/>
+<g font-family="Arial,Helvetica,sans-serif">
+<g font-size="11" font-weight="700" fill="#e5f7ed" letter-spacing="2"><text x="30" y="30">INDEPENDENT DEVELOPER / INDIA</text><text x="930" y="30" text-anchor="end">2026  —  AI STUDIO</text></g>
+<text x="28" y="126" font-size="92" font-weight="900" textLength="904" lengthAdjust="spacingAndGlyphs" fill="url(#word)">KRITYAM SINGH</text>
+<text x="50" y="162" transform="rotate(-5 50 162)" font-family="Georgia,serif" font-size="32" font-style="italic" fill="#fff">engineering intelligence.</text>
+<ellipse cx="480" cy="364" rx="284" ry="21" fill="#05261a" opacity=".24"/>
+<g transform="translate(242 150)">
+<rect x="0" y="0" width="476" height="207" rx="12" fill="#101a16" stroke="#a5b6ad" stroke-width="3"/>
+<rect x="10" y="10" width="456" height="187" rx="4" fill="url(#display)"/>
+<path d="M10 37H466" stroke="#34624d"/><circle cx="24" cy="24" r="3" fill="#ff9e94"/><circle cx="35" cy="24" r="3" fill="#f4d28a"/><circle cx="46" cy="24" r="3" fill="#8be0ac"/>
+<text x="238" y="28" text-anchor="middle" font-size="10" letter-spacing="2" fill="#a6d7ba">DEVELOPER WORKSPACE</text>
+<g font-family="monospace" font-size="15" fill="#b5ddc7"><text x="30" y="66" fill="#77dda7">&gt; whoami</text><text x="30" y="88" fill="#fff" font-size="20" font-weight="bold">Krityam Singh</text><text x="30" y="115">AI / ML  ·  Python  ·  Go</text><text x="30" y="140">Building agents and automation.</text><text x="30" y="167" fill="#77dda7">&gt; research.build.iterate()</text></g>
+<rect x="274" y="155" width="8" height="15" fill="#9ce8b8"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.6s" repeatCount="indefinite"/></rect>
+<path d="M0 207H476L522 220Q522 230 502 231H-26Q-46 230-46 220Z" fill="url(#metal)" stroke="#698078"/><path d="M191 207H285L277 213H199Z" fill="#536b60"/>
+</g>
+<g transform="translate(760 150) rotate(5 74 78)">
+<path d="M54 -62L74 2L94 -62" fill="none" stroke="#cde2d5" stroke-width="9"/>
+<rect x="0" y="0" width="148" height="158" rx="6" fill="#f3f5ee" stroke="#c6d1c9"/><rect x="56" y="7" width="36" height="5" rx="2.5" fill="#335443"/>
+<text x="13" y="34" font-size="17" font-weight="900" fill="#12271e">DEVELOPER</text><text x="13" y="51" font-size="17" font-weight="900" fill="#12271e">CARD</text>
+<path d="M13 60H135" stroke="#12372a"/><g font-size="8" font-weight="700" fill="#345949"><text x="13" y="74">NAME</text><text x="13" y="101">FOCUS</text><text x="13" y="128">GITHUB</text></g>
+<g font-size="10" font-weight="700" fill="#14291f"><text x="13" y="86">KRITYAM SINGH</text><text x="13" y="113">AI / ML ENGINEERING</text><text x="13" y="140">@krityamsingh</text></g>
+</g>
+<g fill="#f3fff6"><text x="30" y="274" font-size="12" font-weight="700" letter-spacing="1.5">01 / BUILD</text><text x="30" y="296" font-size="12">AI agents</text><text x="30" y="314" font-size="12">Machine learning</text><text x="30" y="332" font-size="12">Automation</text></g>
+<path d="M30 391H930" stroke="#e3ffec" stroke-opacity=".45"/>
+<text x="30" y="407" fill="#f0fff5" font-size="10" font-weight="bold" letter-spacing="1.5">RESEARCH  /  BUILD  /  TEST  /  IMPROVE</text><text x="930" y="407" text-anchor="end" fill="#f0fff5" font-size="10" letter-spacing="1.5">OPEN TO COLLABORATION</text>
+</g></svg>
