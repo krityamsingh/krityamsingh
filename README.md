@@ -21,16 +21,7 @@ B.Tech CSE (Artificial Intelligence & Machine Learning) · OIST, India
 
 I am a computer science student specializing in AI and machine learning. I build software that connects intelligent agents, practical automation and responsive user interfaces.
 
-```python
-developer = {
-    "name": "Krityam Singh",
-    "education": "B.Tech CSE (AI/ML)",
-    "languages": ["Python", "Go"],
-    "focus": ["AI agents", "Machine learning", "Automation"],
-    "environment": ["Linux", "Git", "Docker"],
-    "mission": "Turn ambitious ideas into useful software."
-}
-```
+<img src="./assets/my-studio.svg" width="100%" alt="Animated developer terminal with education, programming languages, tools and engineering workflow" />
 
 ## 02 / The project library
 
@@ -50,6 +41,8 @@ developer = {
 
 <sub>CASE 01 / ARTIFICIAL INTELLIGENCE</sub>
 
+<a href="https://github.com/krityamsingh/Genesis"><img src="./assets/case-genesisx.svg" width="100%" alt="GenesisX animated concept illustration" /></a>
+
 ### [GENESISX](https://github.com/krityamsingh/Genesis)
 
 AI platform prototype exploring model routing, agent orchestration, connected memory and workflow execution.
@@ -62,6 +55,8 @@ AI platform prototype exploring model routing, agent orchestration, connected me
 <td width="50%" valign="top">
 
 <sub>CASE 02 / INTELLIGENT MEDIA</sub>
+
+<a href="https://github.com/krityamsingh/AI-Clipping"><img src="./assets/case-ai-clipping.svg" width="100%" alt="AI Clipping animated concept illustration" /></a>
 
 ### [AI CLIPPING](https://github.com/krityamsingh/AI-Clipping)
 
@@ -78,6 +73,8 @@ Local agent-assisted video editing workflows, including transcription, highlight
 
 <sub>CASE 03 / MULTI-AGENT AUTOMATION</sub>
 
+<a href="https://github.com/krityamsingh/SEO-automation-tool"><img src="./assets/case-seo-automation.svg" width="100%" alt="SEO Automation animated concept illustration" /></a>
+
 ### [SEO AUTOMATION](https://github.com/krityamsingh/SEO-automation-tool)
 
 Multi-agent SEO research, task orchestration, shared retrieval memory and verification workflows.
@@ -91,6 +88,8 @@ Multi-agent SEO research, task orchestration, shared retrieval memory and verifi
 
 <sub>CASE 04 / PERSONAL AI ASSISTANTS</sub>
 
+<img src="./assets/case-donna-ai.svg" width="100%" alt="DONNA AI animated concept illustration" />
+
 ### DONNA AI
 
 Personal desktop AI assistant project exploring natural voice interaction, intelligent task assistance and permission-aware desktop automation.
@@ -103,7 +102,7 @@ Personal desktop AI assistant project exploring natural voice interaction, intel
 </tr>
 </table>
 
-*Selected repositories are evolving projects and prototypes; production readiness is not implied.*
+*Animated project visuals are conceptual illustrations, not recorded product demos. Selected projects are evolving prototypes; production readiness is not implied.*
 
 ## 03 / Engineering toolkit
 
