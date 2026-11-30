@@ -49,7 +49,7 @@ Privacy-focused social messaging and communication project. The walkthrough demo
 
 [Visit GenesisXWeb →](https://genesisxweb.in)
 
-<!-- Once the reviewed demo GIF is uploaded to assets/genesisxweb-demo.gif, add its linked image here. -->
+[![GenesisXWeb full walkthrough — looping video preview](./assets/genesisxweb-profile.gif)](https://genesisxweb.in)
 
 </td>
 <td width="50%" valign="top">
