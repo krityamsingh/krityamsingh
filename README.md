@@ -32,7 +32,15 @@ developer = {
 }
 ```
 
-## 02 / Selected work
+## 02 / The project library
+
+<div align="center">
+
+<img src="./assets/project-bookshelf.svg" width="100%" alt="Animated bookshelf featuring GenesisX, AI Clipping, SEO Automation and DONNA AI" />
+
+</div>
+
+### Selected work
 
 <table>
 <tr>
