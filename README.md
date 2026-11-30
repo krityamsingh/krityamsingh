@@ -7,7 +7,7 @@
 B.Tech CSE (Artificial Intelligence & Machine Learning) · OIST, India
 
 [![Projects](https://img.shields.io/badge/EXPLORE_PROJECTS-11402C?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krityamsingh?tab=repositories)
-[![Portfolio](https://img.shields.io/badge/PROJECT_STARK-11402C?style=for-the-badge&logo=react&logoColor=CFEFE0)](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+[![AI Research](https://img.shields.io/badge/AI_RESEARCH-11402C?style=for-the-badge&logo=python&logoColor=CFEFE0)](https://github.com/krityamsingh/krityamsingh#04--research--development)
 [![Email](https://img.shields.io/badge/CONTACT-11402C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krityamsingh100@gmail.com)
 [![Telegram](https://img.shields.io/badge/TELEGRAM-11402C?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Unrealrajput)
 
@@ -79,15 +79,15 @@ Multi-agent SEO research, task orchestration, shared retrieval memory and verifi
 </td>
 <td width="50%" valign="top">
 
-<sub>CASE 04 / CREATIVE ENGINEERING</sub>
+<sub>CASE 04 / PERSONAL AI ASSISTANTS</sub>
 
-### [PROJECT STARK](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+### DONNA AI
 
-Cinematic personal portfolio exploring scroll-driven storytelling, interactive WebGL and responsive design.
+Personal desktop AI assistant project exploring natural voice interaction, intelligent task assistance and permission-aware desktop automation.
 
-`React` `TypeScript` `Three.js`
+`Python` `AI Agents` `Voice AI`
 
-[Explore repository →](https://github.com/krityamsingh/krityam-project-stark-portfolio)
+**Status:** In development · Source not publicly available.
 
 </td>
 </tr>
@@ -125,7 +125,7 @@ Cinematic personal portfolio exploring scroll-driven storytelling, interactive W
 
 | Area | Current direction |
 | :--- | :--- |
-| Personal AI assistants | DONNA — exploring desktop AI assistance, voice interaction and permission-aware automation |
+| Personal AI assistants | Natural language interaction, local AI and desktop automation |
 | AI engineering | Agent orchestration, model integration, retrieval and evaluation |
 | Machine learning | Data preprocessing, training and model evaluation |
 | Software development | Backend APIs, user interfaces, debugging and deployment |
